@@ -52,7 +52,7 @@ trait ApiMarkdownTrait
 
         $lastException = $exceptions[array_key_last($exceptions)];
         static::$renderer->apiContext->errors[] = [
-            'file' => $lastException->context !== null ? $lastException->context->sourceFile : null,
+            'file' => $lastException->context?->sourceFile,
             'message' => $lastException->getMessage(),
         ];
 
