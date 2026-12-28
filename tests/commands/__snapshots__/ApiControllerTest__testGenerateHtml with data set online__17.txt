@@ -1,0 +1,200 @@
+<h1>Class yiiunit\apidoc\data\api\classes\MethodTags</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+                | <a>Methods</a>
+            </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+            <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-methodtags">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>MethodTags</a></td></tr>
+                                        </table>
+
+<div class="class-description">
+    <p><strong>Description.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<a></a>
+
+<div class="doc-method summary toggle-target-container">
+    <h2>Public Methods</h2>
+
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-method" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags#getGenericTypes()-detail">getGenericTypes()</a></td>
+                    <td>Description.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>MethodTags</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags#getIntWithParams()-detail">getIntWithParams()</a></td>
+                    <td>Description.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>MethodTags</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags#getMixedWithoutParams()-detail">getMixedWithoutParams()</a></td>
+                    <td>Description.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-methodtags">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>MethodTags</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+
+<h2>Method Details</h2>
+
+<div class="method-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+            <div
+             class="">
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-methodtags#getGenericTypes()-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                getGenericTypes()
+
+                <span class="detail-header-tag small">
+                    public                                                            method
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Description.</strong></p>
+                                                                </div>
+
+            <table class="detail-table table table-striped table-bordered table-hover">
+                <tr><td colspan="3" class="signature"><span class="signature-defs">public</span><a href="yiiunit-apidoc-data-api-classes-methodtags#getGenericTypes()-detail">getGenericTypes</a>( ): <span class="signature-type"><a href="yiiunit-apidoc-data-api-classes-generictypes">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>GenericTypes</a>&lt;<a href="https://www.php.net/language.types.integer">integer</a>, <a href="https://www.php.net/language.types.string">string</a>&gt;</span></td></tr>
+
+                                    
+                                            <tr>
+                            <th class="param-name-col">return</th>
+                            <td class="param-type-col"><a href="yiiunit-apidoc-data-api-classes-generictypes">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>GenericTypes</a>&lt;<a href="https://www.php.net/language.types.integer">integer</a>, <a href="https://www.php.net/language.types.string">string</a>&gt;</td>
+                            <td class="param-desc-col">
+                                                            </td>
+                        </tr>
+                    
+                                                </table>
+
+            
+            
+            
+        </div>
+            <div
+             class="">
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-methodtags#getIntWithParams()-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                getIntWithParams()
+
+                <span class="detail-header-tag small">
+                    public                                                            method
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Description.</strong></p>
+                                                                </div>
+
+            <table class="detail-table table table-striped table-bordered table-hover">
+                <tr><td colspan="3" class="signature"><span class="signature-defs">public</span><a href="yiiunit-apidoc-data-api-classes-methodtags#getIntWithParams()-detail">getIntWithParams</a>( <span class="signature-type"><a href="https://www.php.net/language.types.mixed">mixed</a></span><span style="color: #0000BB">$test</span>, <span class="signature-type"><a href="https://www.php.net/language.types.integer">integer</a></span><span style="color: #0000BB">$test2</span>, <span class="signature-type"><a href="https://www.php.net/language.types.integer">integer</a>|<a href="https://www.php.net/language.types.string">string</a></span><span style="color: #0000BB">$test3</span> ): <span class="signature-type"><a href="https://www.php.net/language.types.integer">integer</a></span></td></tr>
+
+                                                            <tr>
+                            <td class="param-name-col"><span style="color: #0000BB">$test</span></td>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.mixed">mixed</a></td>
+                            <td class="param-desc-col">
+                                                           </td>
+                        </tr>
+                                            <tr>
+                            <td class="param-name-col"><span style="color: #0000BB">$test2</span></td>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.integer">integer</a></td>
+                            <td class="param-desc-col">
+                                                           </td>
+                        </tr>
+                                            <tr>
+                            <td class="param-name-col"><span style="color: #0000BB">$test3</span></td>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.integer">integer</a>|<a href="https://www.php.net/language.types.string">string</a></td>
+                            <td class="param-desc-col">
+                                                           </td>
+                        </tr>
+                    
+                                            <tr>
+                            <th class="param-name-col">return</th>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.integer">integer</a></td>
+                            <td class="param-desc-col">
+                                                            </td>
+                        </tr>
+                    
+                                                </table>
+
+            
+            
+            
+        </div>
+            <div
+             class="">
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-methodtags#getMixedWithoutParams()-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                getMixedWithoutParams()
+
+                <span class="detail-header-tag small">
+                    public                                                            method
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Description.</strong></p>
+                                                                </div>
+
+            <table class="detail-table table table-striped table-bordered table-hover">
+                <tr><td colspan="3" class="signature"><span class="signature-defs">public</span><a href="yiiunit-apidoc-data-api-classes-methodtags#getMixedWithoutParams()-detail">getMixedWithoutParams</a>( ): <span class="signature-type"><a href="https://www.php.net/language.types.mixed">mixed</a></span></td></tr>
+
+                                    
+                                            <tr>
+                            <th class="param-name-col">return</th>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.mixed">mixed</a></td>
+                            <td class="param-desc-col">
+                                                            </td>
+                        </tr>
+                    
+                                                </table>
+
+            
+            
+            
+        </div>
+    </div>
+    

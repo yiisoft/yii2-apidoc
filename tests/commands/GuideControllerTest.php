@@ -88,7 +88,7 @@ class GuideControllerTest extends TestCase
             $filePath = $outputPath . DIRECTORY_SEPARATOR . "guide-{$filename}.html";
             $this->assertTrue(file_exists($filePath));
             $fileContent = $this->removeDynamicContentFromHtml(file_get_contents($filePath));
-            $this->assertMatchesHtmlSnapshot($fileContent);
+            $this->assertMatchesTextSnapshot($fileContent);
         }
     }
 
