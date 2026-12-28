@@ -32,12 +32,12 @@
         "scrivo/highlight.php": "^9.0"
     },
     "require-dev": {
-        "yiisoft/yii2-bootstrap": "~2.0.0",
+        "yiisoft/yii2-bootstrap": "~2.1.0",
         "phpunit/phpunit": "^11.5",
         "spatie/phpunit-snapshot-assertions": "^5.0",
         "phpstan/phpstan": "^2.1",
         "rector/rector": "^2.3",
-        "mspirkov/yii2-rector": "^0.2",
+        "mspirkov/yii2-rector": "^1.0",
         "friendsofphp/php-cs-fixer": "^3.95"
     },
     "repositories": [
