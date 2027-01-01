@@ -29,7 +29,7 @@ final class MarkdownContext
         $subjects = new SplObjectStorage();
 
         foreach (['classes', 'interfaces', 'traits'] as $category) {
-            foreach ($context->$category as $name => $type) {
+            foreach ($context->{$category} as $name => $type) {
                 $class = $type::class;
                 $copy = new $class();
                 $copy->name = $type->name;
@@ -50,14 +50,14 @@ final class MarkdownContext
         }
 
         foreach (['classes', 'interfaces', 'traits'] as $category) {
-            foreach ($context->$category as $name => $type) {
+            foreach ($context->{$category} as $name => $type) {
                 $copy = $result->{$category}[$name];
 
                 foreach (['methods', 'properties', 'constants', 'events'] as $members) {
                     if (!property_exists($type, $members)) {
                         continue;
                     }
-                    foreach ($type->$members as $memberName => $member) {
+                    foreach ($type->{$members} as $memberName => $member) {
                         // Inherited members are shared by many types. Keep that sharing in the cache.
                         if (!isset($subjects[$member])) {
                             $memberClass = $member::class;

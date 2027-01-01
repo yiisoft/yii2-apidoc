@@ -236,15 +236,15 @@ class Context extends Component
             $parent = $this->classes[$parent->name];
 
             foreach ($attrNames as $attrName) {
-                foreach ($parent->$attrName as $item) {
+                foreach ($parent->{$attrName} as $item) {
                     if (
-                        isset($class->$attrName[$item->name]) &&
-                        !isset($this->traits[$class->$attrName[$item->name]->definedBy])
+                        isset($class->{$attrName}[$item->name]) &&
+                        !isset($this->traits[$class->{$attrName}[$item->name]->definedBy])
                     ) {
                         continue;
                     }
 
-                    $class->$attrName[$item->name] = $item;
+                    $class->{$attrName}[$item->name] = $item;
                 }
             }
         }
@@ -308,12 +308,12 @@ class Context extends Component
 
                 // set all properties that are empty.
                 foreach (['shortDescription', 'type', 'since'] as $property) {
-                    if (empty($p->$property) || is_string($p->$property) && trim($p->$property) === '') {
+                    if (empty($p->{$property}) || is_string($p->{$property}) && trim($p->{$property}) === '') {
                         // only copy @since if the package names are equal (or missing)
                         if ($property === 'since' && $p->getPackageName() !== $inheritedProperty->getPackageName()) {
                             continue;
                         }
-                        $p->$property = $inheritedProperty->$property;
+                        $p->{$property} = $inheritedProperty->{$property};
                     }
                 }
                 // descriptions will be concatenated.
@@ -344,12 +344,12 @@ class Context extends Component
                 }
                 // set all properties that are empty.
                 foreach (['shortDescription', 'return', 'returnType', 'exceptions', 'since'] as $property) {
-                    if (empty($m->$property) || is_string($m->$property) && trim($m->$property) === '') {
+                    if (empty($m->{$property}) || is_string($m->{$property}) && trim($m->{$property}) === '') {
                         // only copy @since if the package names are equal (or missing)
                         if ($property === 'since' && $m->getPackageName() !== $inheritedMethod->getPackageName()) {
                             continue;
                         }
-                        $m->$property = $inheritedMethod->$property;
+                        $m->{$property} = $inheritedMethod->{$property};
                     }
                 }
                 // descriptions will be concatenated.
