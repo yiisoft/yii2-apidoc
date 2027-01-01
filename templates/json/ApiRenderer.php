@@ -68,9 +68,9 @@ class ApiRenderer extends BaseApiRenderer implements ViewContextInterface
 
         foreach (get_object_vars($data) as $key => $value) {
             if ($key === 'parent') {
-                unset($data->$key);
+                unset($data->{$key});
             } elseif (is_object($value) || is_array($value)) {
-                $data->$key = $this->removeParentFieldsRecursive($value);
+                $data->{$key} = $this->removeParentFieldsRecursive($value);
             }
         }
 
