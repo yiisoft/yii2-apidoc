@@ -45,7 +45,8 @@ class PropertyDoc extends BaseDoc
      */
     public bool $hasReadonlyModifier = false;
     /**
-     * @var string[] Names of the property hooks (`get`, `set`), including the ones inherited from parents.
+     * @var string[] Names of the property hooks (`get`, `set`). If the property declares at least one hook,
+     * the ones inherited from parents are included as well.
      * @since 4.0.3
      */
     public array $hooks = [];
