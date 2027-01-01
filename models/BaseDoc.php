@@ -175,7 +175,9 @@ class BaseDoc extends BaseObject
      */
     public function getPackageName()
     {
-        if (!$this->sourceFile || !preg_match('/\/vendor\/([\w\-]+\/[\w\-]+)/', $this->sourceFile, $match)) {
+        // Windows paths contain backslashes
+        $sourceFile = str_replace('\\', '/', (string) $this->sourceFile);
+        if (!preg_match('/\/vendor\/([\w\-]+\/[\w\-]+)/', $sourceFile, $match)) {
             return null;
         }
 

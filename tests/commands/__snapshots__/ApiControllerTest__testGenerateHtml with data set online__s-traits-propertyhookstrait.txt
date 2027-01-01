@@ -1,0 +1,87 @@
+<h1>Trait yiiunit\apidoc\data\api\traits\PropertyHooksTrait</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+            | <a>Properties</a>
+                </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+                                    <tr><th>Implemented by</th><td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a></td></tr>
+                </table>
+
+<div class="class-description">
+    <p><strong>Trait with a property hook.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<div class="doc-property summary toggle-target-container">
+    <h2>Public Properties</h2>
+
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-property" />
+            <col class="col-type" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-traits-propertyhookstrait#$traitProperty-detail">$traitProperty</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only trait property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-traits-propertyhookstrait">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>traits\<wbr>PropertyHooksTrait</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+<a></a>
+
+
+<h2>Property Details</h2>
+
+<div class="property-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-traits-propertyhookstrait#$traitProperty-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $traitProperty
+                <span class="detail-header-tag small">
+                    public                                        <em>read-only</em>                                         property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Getter-only trait property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-traits-propertyhookstrait#$traitProperty-detail">$traitProperty</a> { get; }</div>
+            
+            
+        </div>
+    </div>

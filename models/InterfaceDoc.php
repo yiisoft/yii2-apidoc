@@ -53,7 +53,9 @@ class InterfaceDoc extends TypeDoc
 
     protected function initProperties($reflector, $context)
     {
-        // interface can not have properties
+        // interface can only have native properties (with hooks), `@property` tags are ignored
         $this->properties = [];
+
+        parent::initProperties($reflector, $context);
     }
 }

@@ -1,0 +1,67 @@
+<h1>Abstract Class yiiunit\apidoc\data\api\classes\AbstractPropertyHooks</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+            | <a>Properties</a>
+                </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+            <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooks</a></td></tr>
+                <tr><th>Implements</th><td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a>, <a href="yiiunit-apidoc-data-api-interfaces-propertyhookssubinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksSubInterface</a></td></tr>
+                                    </table>
+
+<div class="class-description">
+    <p><strong>Abstract class that does not implement interface properties.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<div class="doc-property summary toggle-target-container">
+    <h2>Public Properties</h2>
+
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-property" />
+            <col class="col-type" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooks#$getAndSet-detail">$getAndSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with a getter and a setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooks#$getOnly-detail">$getOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+<a></a>
+
+    

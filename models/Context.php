@@ -131,6 +131,15 @@ class Context extends Component
                 }
             }
         }
+        // inherit interface properties, must be done before inheriting docs
+        $processedInterfaces = [];
+        foreach ($this->interfaces as $interface) {
+            $this->handleInterfacePropertyInheritance($interface, $processedInterfaces);
+        }
+        // inherit property hooks, must be done while classes contain only their own properties
+        foreach ($this->classes as $class) {
+            $this->inheritPropertyHooks($class);
+        }
         // inherit docs
         foreach ($this->classes as $class) {
             $this->inheritDocs($class);
@@ -215,6 +224,107 @@ class Context extends Component
             if ($class->isAbstract) {
                 foreach ($this->interfaces[$interface]->methods as $method) {
                     $class->methods[$method->name] ??= $method;
+                }
+            }
+        }
+
+        // add not implemented interface properties and hooks
+        if ($class->isAbstract) {
+            $interfaceProperties = $this->collectInterfaceProperties($class->interfaces);
+            foreach ($interfaceProperties as $name => $interfaceProperty) {
+                $property = $class->properties[$name] ?? null;
+                if ($property !== null && $property->hooks !== []) {
+                    // the original object may be shared with other types and must not be changed
+                    $class->properties[$name] = clone $property;
+                    $class->properties[$name]->inheritHooks($interfaceProperty);
+                }
+            }
+            $class->properties = array_merge($interfaceProperties, $class->properties);
+        }
+    }
+
+    /**
+     * Adds properties of parent interfaces to an interface.
+     * @param array<string, true> $processed names of the interfaces that have been handled already
+     */
+    private function handleInterfacePropertyInheritance(InterfaceDoc $interface, array &$processed): void
+    {
+        if (isset($processed[$interface->name])) {
+            return;
+        }
+        $processed[$interface->name] = true;
+
+        foreach ($interface->parentInterfaces as $parentName) {
+            if (isset($this->interfaces[$parentName])) {
+                $this->handleInterfacePropertyInheritance($this->interfaces[$parentName], $processed);
+            }
+        }
+
+        $parentProperties = $this->collectInterfaceProperties($interface->parentInterfaces);
+        foreach ($interface->properties as $name => $property) {
+            $inheritTag = $property->getFirstTag(BaseDoc::INHERITDOC_TAG_NAME);
+            if (!isset($parentProperties[$name])) {
+                if ($inheritTag !== null) {
+                    $this->errors[] = [
+                        'line' => $property->startLine,
+                        'file' => $interface->sourceFile,
+                        'message' => "Property {$property->name} has no parent to inherit from in {$interface->name}.",
+                    ];
+                }
+                continue;
+            }
+
+            $property->inheritHooks($parentProperties[$name]);
+            if ($inheritTag !== null) {
+                $this->inheritPropertyDocs($property, $parentProperties[$name], $inheritTag);
+            }
+        }
+        $interface->properties = array_merge($parentProperties, $interface->properties);
+    }
+
+    /**
+     * Returns properties of the given interfaces, combining the hooks of the properties with the same name.
+     * @param string[] $interfaceNames
+     * @return array<string, PropertyDoc>
+     */
+    private function collectInterfaceProperties(array $interfaceNames): array
+    {
+        $properties = [];
+        foreach ($interfaceNames as $interfaceName) {
+            if (!isset($this->interfaces[$interfaceName])) {
+                continue;
+            }
+
+            foreach ($this->interfaces[$interfaceName]->properties as $name => $property) {
+                if (isset($properties[$name])) {
+                    // the original object belongs to another interface and must not be changed
+                    $properties[$name] = clone $properties[$name];
+                    $properties[$name]->inheritHooks($property);
+                } else {
+                    $properties[$name] = $property;
+                }
+            }
+        }
+
+        return $properties;
+    }
+
+    /**
+     * Adds hooks of the overridden parent properties to the class properties.
+     */
+    private function inheritPropertyHooks(ClassDoc $class): void
+    {
+        foreach ($class->properties as $name => $property) {
+            // properties of traits are shared between classes and must not be changed
+            if ($property->hooks === [] || $property->definedBy !== $class->name) {
+                continue;
+            }
+
+            foreach ($this->getParents($class) as $parent) {
+                $parentProperty = $parent->properties[$name] ?? null;
+                // properties described by `@property` tags have no line and are not overridden by native ones
+                if ($parentProperty !== null && $parentProperty->startLine !== null) {
+                    $property->inheritHooks($parentProperty);
                 }
             }
         }
@@ -306,24 +416,7 @@ class Context extends Component
                     continue;
                 }
 
-                // set all properties that are empty.
-                foreach (['shortDescription', 'type', 'since'] as $property) {
-                    if (empty($p->{$property}) || is_string($p->{$property}) && trim($p->{$property}) === '') {
-                        // only copy @since if the package names are equal (or missing)
-                        if ($property === 'since' && $p->getPackageName() !== $inheritedProperty->getPackageName()) {
-                            continue;
-                        }
-                        $p->{$property} = $inheritedProperty->{$property};
-                    }
-                }
-                // descriptions will be concatenated.
-                $p->description = $this->inheritDescription(
-                    $p->description,
-                    $inheritedProperty->description,
-                    $inheritTag
-                );
-
-                $p->removeTag(BaseDoc::INHERITDOC_TAG_NAME);
+                $this->inheritPropertyDocs($p, $inheritedProperty, $inheritTag);
             }
         }
 
@@ -378,6 +471,28 @@ class Context extends Component
         }
     }
 
+    private function inheritPropertyDocs(PropertyDoc $property, PropertyDoc $parentProperty, Tag $inheritTag): void
+    {
+        // set all properties that are empty.
+        foreach (['shortDescription', 'type', 'since'] as $field) {
+            if (empty($property->{$field}) || is_string($property->{$field}) && trim($property->{$field}) === '') {
+                // only copy @since if the package names are equal (or missing)
+                if ($field === 'since' && $property->getPackageName() !== $parentProperty->getPackageName()) {
+                    continue;
+                }
+                $property->{$field} = $parentProperty->{$field};
+            }
+        }
+        // descriptions will be concatenated.
+        $property->description = $this->inheritDescription(
+            $property->description,
+            $parentProperty->description,
+            $inheritTag
+        );
+
+        $property->removeTag(BaseDoc::INHERITDOC_TAG_NAME);
+    }
+
     /**
      * @param MethodDoc $method
      * @param ClassDoc $class
@@ -422,7 +537,7 @@ class Context extends Component
         foreach ($inheritanceCandidates as $candidate) {
             if (isset($candidate->properties[$method->name])) {
                 $cproperty = $candidate->properties[$method->name];
-                if ($cproperty->hasTag(BaseDoc::INHERITDOC_TAG_NAME)) {
+                if (!$candidate instanceof InterfaceDoc && $cproperty->hasTag(BaseDoc::INHERITDOC_TAG_NAME)) {
                     $this->inheritDocs($candidate);
                 }
                 $properties[] = $cproperty;

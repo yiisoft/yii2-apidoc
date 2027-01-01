@@ -2,12 +2,13 @@
 
 use yii\apidoc\helpers\ApiMarkdown;
 use yii\apidoc\models\ClassDoc;
+use yii\apidoc\models\InterfaceDoc;
 use yii\apidoc\models\TraitDoc;
 use yii\helpers\ArrayHelper;
 
 /**
  * @var \yii\web\View $this
- * @var ClassDoc|TraitDoc $type
+ * @var ClassDoc|InterfaceDoc|TraitDoc $type
  */
 
 /** @var \yii\apidoc\templates\html\ApiRenderer $renderer */
@@ -51,7 +52,7 @@ ArrayHelper::multisort($properties, 'name');
 
                 <span class="detail-header-tag small">
                     <?= $property->visibility ?>
-                    <?= $property->isStatic ? 'static' : '' ?>
+                    <?= implode(' ', array_slice($renderer->getPropertyModifiers($property), 1)) ?>
                     <?= $property->getIsReadOnly() ? '<em>read-only</em> ' : '' ?>
                     <?= $property->getIsWriteOnly() ? '<em>write-only</em> ' : ''?>
                     property

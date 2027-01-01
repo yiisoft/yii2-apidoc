@@ -73,6 +73,11 @@ class BaseClass extends AbstractClass
     public array $baseClassProperty;
 
     /**
+     * Description.
+     */
+    public static string $staticBaseClassProperty = 'value';
+
+    /**
      * Description
      *
      * @param array<string, mixed> $config

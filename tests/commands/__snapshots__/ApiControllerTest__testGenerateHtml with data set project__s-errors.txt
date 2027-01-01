@@ -102,4 +102,11 @@ Array
             [message] => Undefined parameter documented: $nonExistentParam in invalidParamAndReturn().
         )
 
+    [15] => Array
+        (
+            [line] => 19
+            [file] => tests/data/api/interfaces/InvalidPropertyHooksInterface.php
+            [message] => Property $withoutParent has no parent to inherit from in yiiunit\apidoc\data\api\interfaces\InvalidPropertyHooksInterface.
+        )
+
 )

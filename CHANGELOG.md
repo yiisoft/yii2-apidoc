@@ -4,7 +4,8 @@ Yii Framework 2 apidoc extension Change Log
 4.0.3 under development
 -----------------------
 
-- no changes in this release.
+- Bug #409: Fix rendering of asymmetric property visibility, property hooks, interface properties and `readonly` properties (mspirkov)
+- Bug #411: Fix inheriting `@since` from other packages on Windows (mspirkov)
 
 
 4.0.2 November 04, 2026

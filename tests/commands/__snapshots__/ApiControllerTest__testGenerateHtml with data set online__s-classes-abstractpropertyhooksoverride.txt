@@ -1,0 +1,116 @@
+<h1>Abstract Class yiiunit\apidoc\data\api\classes\AbstractPropertyHooksOverride</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+            | <a>Properties</a>
+                </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+            <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooksOverride</a></td></tr>
+                <tr><th>Implements</th><td><a href="https://www.php.net/class.countable">Countable</a>, <a href="yiiunit-apidoc-data-api-interfaces-propertyhookssubinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksSubInterface</a></td></tr>
+                                    </table>
+
+<div class="class-description">
+    <p><strong>Abstract class that redeclares interface properties with only a part of their hooks.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<div class="doc-property summary toggle-target-container">
+    <h2>Public Properties</h2>
+
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-property" />
+            <col class="col-type" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getAndSet-detail">$getAndSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with an implemented getter, the setter is still required by the interface.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooksOverride</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getOnly-detail">$getOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Abstract property, the setter is still required by the interface.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooksOverride</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+<a></a>
+
+
+<h2>Property Details</h2>
+
+<div class="property-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getAndSet-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $getAndSet
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property with an implemented getter, the setter is still required by the interface.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getAndSet-detail">$getAndSet</a> { get; set; }</div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getOnly-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $getOnly
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Abstract property, the setter is still required by the interface.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride#$getOnly-detail">$getOnly</a> { get; set; }</div>
+            
+            
+        </div>
+    </div>
+    

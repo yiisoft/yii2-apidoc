@@ -70,7 +70,9 @@ class ApiControllerTest extends TestCase
     public function testGenerateHtml(string $template, string $outputPart): void
     {
         $sourceFilesDir = Yii::getAlias('@yiiunit/apidoc/data/api');
-        $output = $this->generateApi($sourceFilesDir, '@runtime', ['template' => $template]);
+        // The `vendor` directory is skipped by default, so the package is passed as a separate source
+        $sourceDirs = "{$sourceFilesDir},{$sourceFilesDir}/vendor/acme/package";
+        $output = $this->generateApi($sourceDirs, '@runtime', ['template' => $template]);
 
         $this->assertNotEmpty($output);
         $this->assertStringContainsString($outputPart, $output);

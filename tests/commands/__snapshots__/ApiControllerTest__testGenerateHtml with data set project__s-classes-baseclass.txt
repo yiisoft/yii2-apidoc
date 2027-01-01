@@ -105,6 +105,12 @@ an unknown printer took a galley of type and scrambled it to make a type specime
                     <td>Description.</td>
                     <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>BaseClass</a></td>
                 </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html#$staticBaseClassProperty-detail">$staticBaseClassProperty</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Description.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>BaseClass</a></td>
+                </tr>
                                                 <tr class="inherited">
                     <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html#$traitProp-detail">$traitProp</a></td>
                     <td><a href="https://www.php.net/language.types.integer">integer</a></td>
@@ -374,6 +380,27 @@ an unknown printer took a galley of type and scrambled it to make a type specime
                                                                 </div>
 
             <div class="signature"><span class="signature-defs">public</span><span class="signature-type"></span><a href="yiiunit-apidoc-data-api-classes-baseclass.html#$deprecatedSinceBaseClassProperty-detail">$deprecatedSinceBaseClassProperty</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #0000BB">null</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-baseclass.html#$staticBaseClassProperty-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $staticBaseClassProperty
+                <span class="detail-header-tag small">
+                    public                    static                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Description.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public static</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-baseclass.html#$staticBaseClassProperty-detail">$staticBaseClassProperty</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">'value'</span></div>
             
             
         </div>

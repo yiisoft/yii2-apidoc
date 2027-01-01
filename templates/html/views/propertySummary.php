@@ -2,12 +2,13 @@
 
 use yii\apidoc\helpers\ApiMarkdown;
 use yii\apidoc\models\ClassDoc;
+use yii\apidoc\models\InterfaceDoc;
 use yii\apidoc\models\TraitDoc;
 use yii\helpers\ArrayHelper;
 
 /**
  * @var \yii\web\View $this
- * @var ClassDoc|TraitDoc $type
+ * @var ClassDoc|InterfaceDoc|TraitDoc $type
  * @var bool $protected
  */
 
