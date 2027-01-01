@@ -2,14 +2,14 @@ Array
 (
     [0] => Array
         (
-            [line] => 98
+            [line] => 103
             [file] => tests/data/api/classes/BaseClass.php
             [message] => No docblock for element 'methodWithoutDocBlock'
         )
 
     [1] => Array
         (
-            [line] => 103
+            [line] => 108
             [file] => tests/data/api/classes/BaseClass.php
             [message] => No short description for Method 'methodWithoutDescriptions'
         )

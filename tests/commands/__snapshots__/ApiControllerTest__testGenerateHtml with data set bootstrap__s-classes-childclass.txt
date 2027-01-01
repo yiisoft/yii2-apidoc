@@ -112,6 +112,12 @@ an unknown printer took a galley of type and scrambled it to make a type specime
                     <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>BaseClass</a></td>
                 </tr>
                                                 <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-childclass.html#$staticBaseClassProperty-detail">$staticBaseClassProperty</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Description.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-baseclass.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>BaseClass</a></td>
+                </tr>
+                                                <tr class="inherited">
                     <td><a href="yiiunit-apidoc-data-api-classes-childclass.html#$traitProp-detail">$traitProp</a></td>
                     <td><a href="https://www.php.net/language.types.integer">integer</a></td>
                     <td>Description</td>

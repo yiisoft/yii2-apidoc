@@ -10,7 +10,7 @@
         <col class="col-value" />
     </colgroup>
             <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooksOverride</a></td></tr>
-                <tr><th>Implements</th><td><a href="yiiunit-apidoc-data-api-interfaces-propertyhookssubinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksSubInterface</a></td></tr>
+                <tr><th>Implements</th><td><a href="https://www.php.net/class.countable">Countable</a>, <a href="yiiunit-apidoc-data-api-interfaces-propertyhookssubinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksSubInterface</a></td></tr>
                                     </table>
 
 <div class="class-description">

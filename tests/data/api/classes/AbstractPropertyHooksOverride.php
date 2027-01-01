@@ -8,12 +8,13 @@
 
 namespace yiiunit\apidoc\data\api\classes;
 
+use Countable;
 use yiiunit\apidoc\data\api\interfaces\PropertyHooksSubInterface;
 
 /**
  * Abstract class that redeclares interface properties with only a part of their hooks.
  */
-abstract class AbstractPropertyHooksOverride implements PropertyHooksSubInterface
+abstract class AbstractPropertyHooksOverride implements PropertyHooksSubInterface, Countable
 {
     /**
      * @var string Abstract property, the setter is still required by the interface.
