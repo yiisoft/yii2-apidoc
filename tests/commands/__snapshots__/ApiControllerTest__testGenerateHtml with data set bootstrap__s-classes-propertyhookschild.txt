@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="language" content="en" />
+        
+
+
+
+
+
+    <title>PropertyHooksChild, yiiunit\apidoc\data\api\classes\PropertyHooksChild - Yii Framework 2.0 API Documentation</title>
+</head>
+<body>
+
+<div class="wrap">
+    <nav class="navbar-inverse navbar-fixed-top navbar"><div class="navbar-header"><button type="button" class="navbar-toggle" data-toggle="collapse"><span class="sr-only">Toggle navigation</span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span></button><a class="navbar-brand" href="./index.html">Yii Framework 2.0 API Documentation</a></div><div class="collapse navbar-collapse"><ul class="navbar-nav nav"><li><a href="./index.html">Class reference</a></li></ul><div class="navbar-form navbar-left" role="search">
+  <div class="form-group">
+    <input type="text" class="form-control" placeholder="Search">
+  </div>
+</div>
+</div></nav>
+    <div style="display: none;" class="modal-content">
+        <ul>
+        </ul>
+    </div>
+
+    
+<div class="row">
+    <div class="col-md-3">
+                    </div>
+    <div class="col-md-9 api-content" role="main"><h1>Class yiiunit\apidoc\data\api\classes\PropertyHooksChild</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+            | <a>Properties</a>
+                | <a>Methods</a>
+            </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+            <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a> &raquo;
+<a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td></tr>
+                <tr><th>Implements</th><td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a></td></tr>
+                    <tr><th>Uses Traits</th><td><a href="yiiunit-apidoc-data-api-traits-propertyhookstrait.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>traits\<wbr>PropertyHooksTrait</a></td></tr>
+                            </table>
+
+<div class="class-description">
+    <p><strong>Class that overrides and inherits properties with hooks.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<div class="doc-property summary toggle-target-container">
+    <h2>Public Properties</h2>
+
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-property" />
+            <col class="col-type" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$backed-detail">$backed</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Backed property with a getter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$getAndSet-detail">$getAndSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Inherits the setter of the parent property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$getOnly-detail">$getOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$implicitPublic-detail">$implicitPublic</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with private setter and implicit public visibility.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$magic-detail">$magic</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only, because the parent property is only described by a tag.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$plain-detail">$plain</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Stays writable, because the parent property is backed.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$privateSet-detail">$privateSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with private setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$promoted-detail">$promoted</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Promoted property with protected setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$protectedSet-detail">$protectedSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with protected setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$readonly-detail">$readonly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Native readonly property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$setOnly-detail">$setOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Setter-only virtual property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$traitProperty-detail">$traitProperty</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only trait property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-traits-propertyhookstrait.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>traits\<wbr>PropertyHooksTrait</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<div class="doc-method summary toggle-target-container">
+    <h2>Public Methods</h2>
+
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-method" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="inherited">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#__construct()-detail">__construct()</a></td>
+                    <td>Constructor.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+
+<h2>Property Details</h2>
+
+<div class="property-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$getAndSet-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $getAndSet
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Inherits the setter of the parent property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$getAndSet-detail">$getAndSet</a> { get; set; }</div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$magic-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $magic
+                <span class="detail-header-tag small">
+                    public                                        <em>read-only</em>                                         property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Getter-only, because the parent property is only described by a tag.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$magic-detail">$magic</a> { get; }</div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$plain-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $plain
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Stays writable, because the parent property is backed.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#$plain-detail">$plain</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #0000BB">null</span></div>
+            
+            
+        </div>
+    </div>
+
+<h2>Method Details</h2>
+
+<div class="method-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+            <div
+             class="inherited">
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhookschild.html#__construct()-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                __construct()
+
+                <span class="detail-header-tag small">
+                    public                                                            method
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                                    <p>
+                        <strong>Defined in:</strong>
+                        <a href="yiiunit-apidoc-data-api-classes-propertyhooks.html#__construct()-detail">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks::__construct()</a>                    </p>
+                
+                                    <p><strong>Constructor.</strong></p>
+                                                                </div>
+
+            <table class="detail-table table table-striped table-bordered table-hover">
+                <tr><td colspan="3" class="signature"><span class="signature-defs">public</span><a href="yiiunit-apidoc-data-api-classes-propertyhooks.html#__construct()-detail">__construct</a>( <span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><span style="color: #0000BB">$promoted</span> ): <span class="signature-type"><a href="https://www.php.net/language.types.mixed">mixed</a></span></td></tr>
+
+                                                            <tr>
+                            <td class="param-name-col"><span style="color: #0000BB">$promoted</span></td>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.string">string</a></td>
+                            <td class="param-desc-col">
+                                                           </td>
+                        </tr>
+                    
+                    
+                                                </table>
+
+            
+            
+
+    <p>
+        <a class="btn btn-link" data-toggle="collapse" role="button"
+           aria-expanded="false" aria-controls="collapse__construct">
+            Source code
+        </a>
+    </p>
+    <div class="collapse">
+        <div class="card card-body">
+            <pre>
+                <code class="hljs php language-php"><span class="hljs-keyword">public</span><span class="hljs-function"><span class="hljs-keyword">function</span><span class="hljs-title">__construct</span><span class="hljs-params">(
+    <span class="hljs-comment">/**
+     * @var string Promoted property with protected setter.
+     */</span>
+    public protected<span class="hljs-params">(set)</span> string $promoted,
+)</span></span>{
+}
+</code>
+            </pre>
+        </div>
+    </div>
+            
+        </div>
+    </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    /*<![CDATA[*/
+    $('a.toggle').on('click', function () {
+        var $this = $(this);
+        if ($this.hasClass('properties-hidden')) {
+            $this.text($this.text().replace(/Show/,'Hide'));
+            $this.parents('.toggle-target-container').find('.inherited').show();
+            $this.removeClass('properties-hidden');
+        } else {
+            $this.text($this.text().replace(/Hide/,'Show'));
+            $this.parents('.toggle-target-container').find('.inherited').hide();
+            $this.addClass('properties-hidden');
+        }
+
+        return false;
+    });
+    /*]]>*/
+</script>
+
+
+</div>
+
+<footer class="footer">
+        
+    Powered by <a href="https://www.yiiframework.com/" rel="external">Yii Framework</a></footer>
+
+<script>jQuery(function ($) {
+    var shiftWindow = function () { scrollBy(0, -50) };
+    if (location.hash) setTimeout(shiftWindow, 1);
+    window.addEventListener("hashchange", shiftWindow);
+var element = document.createElement("script");
+element.src = "./jssearch.index.js";
+document.body.appendChild(element);
+
+var searchBox = $('#searchbox');
+
+// search when typing in search field
+searchBox.on("keyup", function(event) {
+    var query = $(this).val();
+
+    if (query == '' || event.which == 27) {
+        $('#search-resultbox').hide();
+        return;
+    } else if (event.which == 13) {
+        var selectedLink = $('#search-resultbox a.selected');
+        if (selectedLink.length != 0) {
+            document.location = selectedLink.attr('href');
+            return;
+        }
+    } else if (event.which == 38 || event.which == 40) {
+        $('#search-resultbox').show();
+
+        var selected = $('#search-resultbox a.selected');
+        if (selected.length == 0) {
+            $('#search-results').find('a').first().addClass('selected');
+        } else {
+            var next;
+            if (event.which == 40) {
+                next = selected.parent().next().find('a').first();
+            } else {
+                next = selected.parent().prev().find('a').first();
+            }
+            if (next.length != 0) {
+                var resultbox = $('#search-results');
+                var position = next.position();
+
+//              TODO scrolling is buggy and jumps around
+//                resultbox.scrollTop(Math.floor(position.top));
+//                console.log(position.top);
+
+                selected.removeClass('selected');
+                next.addClass('selected');
+            }
+        }
+
+        return;
+    }
+    $('#search-resultbox').show();
+    $('#search-results').html('<li><span class="no-results">No results</span></li>');
+
+    var result = jssearch.search(query);
+
+    if (result.length > 0) {
+        var i = 0;
+        var resHtml = '';
+
+        for (var key in result) {
+            if (i++ > 20) {
+                break;
+            }
+            resHtml = resHtml +
+            '<li><a href="' + result[key].file.u.substr(3) +'"><span class="title">' + result[key].file.t + '</span>' +
+            '<span class="description">' + result[key].file.d + '</span></a></li>';
+        }
+        $('#search-results').html(resHtml);
+    }
+});
+
+// hide the search results on ESC
+$(document).on("keyup", function(event) { if (event.which == 27) { $('#search-resultbox').hide(); } });
+// hide search results on click to document
+$(document).bind('click', function (e) { $('#search-resultbox').hide(); });
+// except the following:
+searchBox.bind('click', function(e) { e.stopPropagation(); });
+$('#search-resultbox').bind('click', function(e) { e.stopPropagation(); });
+
+});</script></body>
+</html>

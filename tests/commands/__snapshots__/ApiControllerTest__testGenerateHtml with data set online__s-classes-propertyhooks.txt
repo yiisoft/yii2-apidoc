@@ -1,0 +1,450 @@
+<h1>Class yiiunit\apidoc\data\api\classes\PropertyHooks</h1>
+<div class="top-nav">
+    <a href="index.html">All Classes</a>
+            | <a>Properties</a>
+                | <a>Methods</a>
+            </div>
+
+<table class="summaryTable docClass table table-bordered">
+    <colgroup>
+        <col class="col-name" />
+        <col class="col-value" />
+    </colgroup>
+            <tr><th>Inheritance</th><td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td></tr>
+                <tr><th>Implements</th><td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a></td></tr>
+                        <tr><th>Subclasses</th><td><a href="yiiunit-apidoc-data-api-classes-propertyhookschild">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooksChild</a></td></tr>
+                        </table>
+
+<div class="class-description">
+    <p><strong>Class with PHP 8.4 property features.</strong></p>
+    
+    </div>
+
+
+
+
+
+<a></a>
+
+<div class="doc-property summary toggle-target-container">
+    <h2>Public Properties</h2>
+
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-property" />
+            <col class="col-type" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$backed-detail">$backed</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Backed property with a getter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$getAndSet-detail">$getAndSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with a getter and a setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$getOnly-detail">$getOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Getter-only property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$implicitPublic-detail">$implicitPublic</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with private setter and implicit public visibility.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$magic-detail">$magic</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Magic property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$plain-detail">$plain</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property without hooks.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$privateSet-detail">$privateSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with private setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$promoted-detail">$promoted</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Promoted property with protected setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$protectedSet-detail">$protectedSet</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Property with protected setter.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$readonly-detail">$readonly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Native readonly property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                                                <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$setOnly-detail">$setOnly</a></td>
+                    <td><a href="https://www.php.net/language.types.string">string</a></td>
+                    <td>Setter-only virtual property.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<div class="doc-method summary toggle-target-container">
+    <h2>Public Methods</h2>
+
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+    <table class="summary-table table table-striped table-bordered table-hover">
+        <colgroup>
+            <col class="col-method" />
+            <col class="col-description" />
+            <col class="col-defined" />
+        </colgroup>
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+            <th>Defined By</th>
+        </tr>
+
+                                    <tr class="">
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks#__construct()-detail">__construct()</a></td>
+                    <td>Constructor.</td>
+                    <td><a href="yiiunit-apidoc-data-api-classes-propertyhooks">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>PropertyHooks</a></td>
+                </tr>
+                        </table>
+</div>
+
+<a></a>
+
+<a></a>
+
+
+<h2>Property Details</h2>
+
+<div class="property-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited properties</a></p>
+
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$backed-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $backed
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Backed property with a getter.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$backed-detail">$backed</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">'value'</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$getAndSet-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $getAndSet
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property with a getter and a setter.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$getAndSet-detail">$getAndSet</a> { get; set; }</div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$getOnly-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $getOnly
+                <span class="detail-header-tag small">
+                    public                                        <em>read-only</em>                                         property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Getter-only property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$getOnly-detail">$getOnly</a> { get; }</div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$implicitPublic-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $implicitPublic
+                <span class="detail-header-tag small">
+                    public                    private(set)                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property with private setter and implicit public visibility.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public private(set)</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$implicitPublic-detail">$implicitPublic</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">''</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$magic-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $magic
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Magic property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$magic-detail">$magic</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #0000BB">null</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$plain-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $plain
+                <span class="detail-header-tag small">
+                    public                                                                                property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property without hooks.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$plain-detail">$plain</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">'value'</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$privateSet-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $privateSet
+                <span class="detail-header-tag small">
+                    public                    private(set)                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property with private setter.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public private(set)</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$privateSet-detail">$privateSet</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">'John'</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$promoted-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $promoted
+                <span class="detail-header-tag small">
+                    public                    protected(set)                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Promoted property with protected setter.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public protected(set)</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$promoted-detail">$promoted</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #0000BB">null</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$protectedSet-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $protectedSet
+                <span class="detail-header-tag small">
+                    public                    protected(set)                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Property with protected setter.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public protected(set)</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$protectedSet-detail">$protectedSet</a><span style="color: #0000BB"></span><span style="color: #007700">= </span><span style="color: #DD0000">''</span></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$readonly-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $readonly
+                <span class="detail-header-tag small">
+                    public                    readonly                                                            property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Native readonly property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public readonly</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$readonly-detail">$readonly</a></div>
+            
+            
+        </div>
+            <div>
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#$setOnly-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                $setOnly
+                <span class="detail-header-tag small">
+                    public                                                            <em>write-only</em>                     property
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Setter-only virtual property.</strong></p>
+                                                                </div>
+
+            <div class="signature"><span class="signature-defs">public</span><span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#$setOnly-detail">$setOnly</a> { set; }</div>
+            
+            
+        </div>
+    </div>
+
+<h2>Method Details</h2>
+
+<div class="method-doc toggle-target-container">
+    <p><a class="toggle">Hide inherited methods</a></p>
+
+            <div
+             class="">
+            <div class="detail-header h3">
+                <a class="tool-link" title="go to top"><span class="glyphicon glyphicon-arrow-up"></span></a>
+                <a class="tool-link hash" href="yiiunit-apidoc-data-api-classes-propertyhooks#__construct()-detail" title="direct link to this method"><span class="glyphicon icon-hash"></span></a>
+                
+                __construct()
+
+                <span class="detail-header-tag small">
+                    public                                                            method
+                                    </span>
+            </div>
+
+            
+            <div class="doc-description">
+                
+                                    <p><strong>Constructor.</strong></p>
+                                                                </div>
+
+            <table class="detail-table table table-striped table-bordered table-hover">
+                <tr><td colspan="3" class="signature"><span class="signature-defs">public</span><a href="yiiunit-apidoc-data-api-classes-propertyhooks#__construct()-detail">__construct</a>( <span class="signature-type"><a href="https://www.php.net/language.types.string">string</a></span><span style="color: #0000BB">$promoted</span> ): <span class="signature-type"><a href="https://www.php.net/language.types.mixed">mixed</a></span></td></tr>
+
+                                                            <tr>
+                            <td class="param-name-col"><span style="color: #0000BB">$promoted</span></td>
+                            <td class="param-type-col"><a href="https://www.php.net/language.types.string">string</a></td>
+                            <td class="param-desc-col">
+                                                           </td>
+                        </tr>
+                    
+                    
+                                                </table>
+
+            
+            
+
+    <p>
+        <a class="btn btn-link" data-toggle="collapse" role="button"
+           aria-expanded="false" aria-controls="collapse__construct">
+            Source code
+        </a>
+    </p>
+    <div class="collapse">
+        <div class="card card-body">
+            <pre>
+                <code class="hljs php language-php"><span class="hljs-keyword">public</span><span class="hljs-function"><span class="hljs-keyword">function</span><span class="hljs-title">__construct</span><span class="hljs-params">(
+    <span class="hljs-comment">/**
+     * @var string Promoted property with protected setter.
+     */</span>
+    public protected<span class="hljs-params">(set)</span> string $promoted,
+)</span></span>{
+}
+</code>
+            </pre>
+        </div>
+    </div>
+            
+        </div>
+    </div>
+    

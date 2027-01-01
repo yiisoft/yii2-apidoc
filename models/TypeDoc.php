@@ -295,8 +295,8 @@ class TypeDoc extends BaseDoc
     }
 
     /**
-     * @param Class_ $reflector
-     * @param Context $context
+     * @param Class_|Trait_|Interface_ $reflector
+     * @param Context|null $context
      */
     protected function initProperties($reflector, $context)
     {
@@ -308,6 +308,9 @@ class TypeDoc extends BaseDoc
             if ((string) $propertyReflector->getVisibility() !== 'private') {
                 $property = new PropertyDoc($this, $propertyReflector, $context, ['sourceFile' => $this->sourceFile]);
                 $property->definedBy = $this->name;
+                if ($reflector instanceof Class_ && $reflector->isReadOnly()) {
+                    $property->hasReadonlyModifier = true;
+                }
                 $this->properties[$property->name] = $property;
             }
         }

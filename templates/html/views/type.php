@@ -35,7 +35,7 @@ $renderer = $this->context;
 ?></h1>
 <div class="top-nav">
     <a href="<?= $renderer->allClassesUrl ?>">All Classes</a>
-    <?php if (!($type instanceof InterfaceDoc) && !empty($type->properties)): ?>
+    <?php if (!empty($type->properties)): ?>
         | <a href="#properties">Properties</a>
     <?php endif; ?>
     <?php if (!empty($type->methods)): ?>

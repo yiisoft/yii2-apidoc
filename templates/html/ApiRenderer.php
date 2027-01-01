@@ -253,16 +253,43 @@ class ApiRenderer extends BaseApiRenderer implements ViewContextInterface
             return implode('<br />', $sig);
         }
 
-        $definition = [];
-        $definition[] = $property->visibility;
-        if ($property->isStatic) {
-            $definition[] = 'static';
+        $signature = '<span class="signature-defs">' . implode(' ', $this->getPropertyModifiers($property)) . '</span> '
+            . '<span class="signature-type">' . $this->createTypeLink($property->type, $property) . '</span>'
+            . ' ' . $this->createSubjectLink($property, $property->name);
+
+        // Hooks of a backed property do not restrict access to it, so they are an implementation detail.
+        if ($property->isVirtual) {
+            return $signature . ' { ' . implode('; ', $property->hooks) . '; }';
         }
 
-        return '<span class="signature-defs">' . implode(' ', $definition) . '</span> '
-            . '<span class="signature-type">' . $this->createTypeLink($property->type, $property) . '</span>'
-            . ' ' . $this->createSubjectLink($property, $property->name) . ' '
+        // Native readonly properties can not have a default value.
+        if ($property->hasReadonlyModifier) {
+            return $signature;
+        }
+
+        return $signature . ' '
             . ApiMarkdown::highlight('= ' . $this->renderDefaultValue($property->defaultValue), 'php');
+    }
+
+    /**
+     * Returns the property modifiers as they are written in PHP code.
+     * @return string[]
+     * @since 4.0.3
+     */
+    public function getPropertyModifiers(PropertyDoc $property): array
+    {
+        $modifiers = [(string) $property->visibility];
+        if ($property->setVisibility !== null) {
+            $modifiers[] = "{$property->setVisibility}(set)";
+        }
+        if ($property->isStatic) {
+            $modifiers[] = 'static';
+        }
+        if ($property->hasReadonlyModifier) {
+            $modifiers[] = 'readonly';
+        }
+
+        return $modifiers;
     }
 
     public function renderMethodSignature(MethodDoc $method, ?TypeDoc $context = null): string
