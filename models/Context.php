@@ -228,12 +228,18 @@ class Context extends Component
             }
         }
 
-        // add not implemented interface properties
+        // add not implemented interface properties and hooks
         if ($class->isAbstract) {
-            $class->properties = array_merge(
-                $this->collectInterfaceProperties($class->interfaces),
-                $class->properties,
-            );
+            $interfaceProperties = $this->collectInterfaceProperties($class->interfaces);
+            foreach ($interfaceProperties as $name => $interfaceProperty) {
+                $property = $class->properties[$name] ?? null;
+                if ($property !== null && $property->hooks !== []) {
+                    // the original object may be shared with other types and must not be changed
+                    $class->properties[$name] = clone $property;
+                    $class->properties[$name]->inheritHooks($interfaceProperty);
+                }
+            }
+            $class->properties = array_merge($interfaceProperties, $class->properties);
         }
     }
 
@@ -256,12 +262,19 @@ class Context extends Component
 
         $parentProperties = $this->collectInterfaceProperties($interface->parentInterfaces);
         foreach ($interface->properties as $name => $property) {
+            $inheritTag = $property->getFirstTag(BaseDoc::INHERITDOC_TAG_NAME);
             if (!isset($parentProperties[$name])) {
+                if ($inheritTag !== null) {
+                    $this->errors[] = [
+                        'line' => $property->startLine,
+                        'file' => $interface->sourceFile,
+                        'message' => "Property {$property->name} has no parent to inherit from in {$interface->name}.",
+                    ];
+                }
                 continue;
             }
 
             $property->inheritHooks($parentProperties[$name]);
-            $inheritTag = $property->getFirstTag(BaseDoc::INHERITDOC_TAG_NAME);
             if ($inheritTag !== null) {
                 $this->inheritPropertyDocs($property, $parentProperties[$name], $inheritTag);
             }

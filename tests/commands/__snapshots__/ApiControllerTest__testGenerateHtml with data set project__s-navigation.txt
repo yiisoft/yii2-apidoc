@@ -1,5 +1,6 @@
 <div class="list-group"><a class="list-group-item active" data-toggle="collapse" data-parent="#navigation">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes <b class="caret"></b></a><div class="submenu panel-collapse collapse in"><a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-abstractclass.html">AbstractClass</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-abstractpropertyhooks.html">AbstractPropertyHooks</a>
+<a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride.html">AbstractPropertyHooksOverride</a>
 <a class="list-group-item active" href="./yiiunit-apidoc-data-api-classes-baseclass.html">BaseClass</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-baseobjectchildclass.html">BaseObjectChildClass</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-basictypes.html">BasicTypes</a>
@@ -25,6 +26,7 @@
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-shapetypes.html">ShapeTypes</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-classes-templates.html">Templates</a></div>
 <a class="list-group-item" data-toggle="collapse" data-parent="#navigation">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces <b class="caret"></b></a><div class="submenu panel-collapse collapse"><a class="list-group-item" href="./yiiunit-apidoc-data-api-interfaces-baseinterface.html">BaseInterface</a>
+<a class="list-group-item" href="./yiiunit-apidoc-data-api-interfaces-invalidpropertyhooksinterface.html">InvalidPropertyHooksInterface</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-interfaces-propertyhooksinterface.html">PropertyHooksInterface</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-interfaces-propertyhookssubinterface.html">PropertyHooksSubInterface</a>
 <a class="list-group-item" href="./yiiunit-apidoc-data-api-interfaces-subinterface.html">SubInterface</a></div>

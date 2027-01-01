@@ -45,7 +45,7 @@
         <col class="col-value" />
     </colgroup>
                     <tr><th>Extends</th><td><a href="yiiunit-apidoc-data-api-interfaces-propertyhooksinterface.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>interfaces\<wbr>PropertyHooksInterface</a></td></tr>
-                        <tr><th>Implemented by</th><td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooks</a></td></tr>
+                        <tr><th>Implemented by</th><td><a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooks.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooks</a>, <a href="yiiunit-apidoc-data-api-classes-abstractpropertyhooksoverride.html">yiiunit\<wbr>apidoc\<wbr>data\<wbr>api\<wbr>classes\<wbr>AbstractPropertyHooksOverride</a></td></tr>
                     </table>
 
 <div class="class-description">
