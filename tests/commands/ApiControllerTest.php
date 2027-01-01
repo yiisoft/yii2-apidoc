@@ -86,10 +86,12 @@ class ApiControllerTest extends TestCase
                 fn (array $m) => str_replace('\\', '/', $m[1]),
                 $fileContent
             );
-            $this->assertMatchesTextSnapshot($fileContent);
+            $this->assertMatchesTextSnapshot($fileContent, $filename);
         }
 
-        foreach (glob("{$outputPath}/yiiunit-apidoc-data-api*") as $filePath) {
+        $filePrefix = 'yiiunit-apidoc-data-api-';
+        foreach (glob("{$outputPath}/{$filePrefix}*") as $filePath) {
+            $pageName = substr(basename($filePath, '.html'), strlen($filePrefix));
             $fileContent = file_get_contents($filePath);
             $fileContent = $this->removeDynamicContentFromHtml($fileContent);
 
@@ -100,7 +102,16 @@ class ApiControllerTest extends TestCase
             $fileContent = str_replace('=&nbsp;', '= ', $fileContent);
             $fileContent = str_replace('&nbsp;<', ' <', $fileContent);
 
-            $this->assertMatchesTextSnapshot($fileContent);
+            // The navigation lists all types, so it is checked on a single page only.
+            // Otherwise, each new type would change the snapshots of all pages.
+            if (preg_match('#<div class="list-group">.*?</div></div>#s', $fileContent, $matches)) {
+                $fileContent = str_replace($matches[0], '', $fileContent);
+                if ($pageName === 'classes-baseclass') {
+                    $this->assertMatchesTextSnapshot($matches[0], 'navigation');
+                }
+            }
+
+            $this->assertMatchesTextSnapshot($fileContent, $pageName);
             $filesCount++;
         }
 
